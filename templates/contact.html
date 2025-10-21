@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block title %}Контакты - Мое Портфолио{% endblock %}
+
+{% block content %}
+<div class="container mt-5 pt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+            <h1 class="display-4 mb-4 text-witcher">Мои контакты</h1>
+            <p class="lead mb-5 contact-subtitle">Свяжитесь со мной через удобный для вас способ</p>
+
+            <!-- Карточки контактов -->
+            <div class="row justify-content-center">
+                <!-- Email -->
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card h-100 d-flex flex-column">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope fa-3x"></i>
+                        </div>
+                        <h4 class="mt-3">Email</h4>
+                        <div class="email-wrapper flex-grow-1">
+                            <p class="contact-email mb-3 text-break">leshchenkoyuri.1997@gmail.com</p>
+                        </div>
+                        <div class="mt-auto">
+                            <button class="btn btn-outline-primary w-100 copy-email-btn" data-email="leshchenkoyuri.1997@gmail.com">
+                                <i class="fas fa-copy me-2"></i>Скопировать
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Telegram -->
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card h-100 d-flex flex-column">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram fa-3x"></i>
+                        </div>
+                        <h4 class="mt-3">Telegram</h4>
+                        <div class="flex-grow-1">
+                            <p class="contact-info-text mb-3">@LuvTop1</p>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://t.me/LuvTop1" target="_blank" class="btn btn-outline-primary w-100">
+                                <i class="fab fa-telegram me-2"></i>Написать в ТГ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- GitHub -->
+                <div class="col-md-4 mb-4">
+                    <div class="contact-card h-100 d-flex flex-column">
+                        <div class="contact-icon">
+                            <i class="fab fa-github fa-3x"></i>
+                        </div>
+                        <h4 class="mt-3">GitHub</h4>
+                        <div class="flex-grow-1">
+                            <p class="contact-info-text mb-3">Luvtop1</p>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Luvtop1?tab=repositories" target="_blank"
+                               class="btn btn-outline-primary w-100 d-flex align-items-center justify-content-center"
+                               style="height: 48px;">
+                                <i class="fab fa-github me-2"></i>Посмотреть
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Дополнительная информация -->
+            <div class="mt-5 pt-4 border-top">
+                <h5 class="text-witcher mb-3">Обычно отвечаю в течение дня</h5>
+                <p class="contact-preferences">
+                    Предпочитаю общение через Telegram для быстрых вопросов<br>
+                    и email для более детальных обсуждений
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+/* Стиль для подзаголовка */
+.contact-subtitle {
+    color: #d0d0d0 !important;
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* Стиль для текста предпочтений общения */
+.contact-preferences {
+    color: #c8c8c8 !important;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    opacity: 0.95;
+    font-weight: 400;
+}
+
+/* Стиль для email текста */
+.contact-email {
+    color: #d0d0d0 !important;
+    font-size: 0.95rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Стиль для текста контактной информации */
+.contact-info-text {
+    color: #d0d0d0 !important;
+    font-size: 1rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+    .contact-preferences {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .contact-subtitle {
+        font-size: 1.1rem;
+    }
+}
+</style>
+{% endblock %}
