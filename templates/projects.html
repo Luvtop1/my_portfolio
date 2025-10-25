@@ -1,0 +1,155 @@
+{% extends "base.html" %}
+
+{% block title %}Проекты - Мое Портфолио{% endblock %}
+
+{% block content %}
+<div class="container mt-5 pt-5">
+    <div class="row">
+        <div class="col-lg-10 mx-auto">
+            <h1 class="display-4 mb-4 text-witcher">Мои проекты</h1>
+            <p class="lead mb-5">Здесь представлены ключевые проекты, над которыми я работал</p>
+
+            <!-- Проект 1: Система управления парковками -->
+            <div class="project-card mb-5">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h3 class="project-title text-witcher mb-3">Система управления парковками</h3>
+                        <div class="project-meta mb-3">
+                            <span class="badge bg-primary me-2">Backend</span>
+                            <span class="badge bg-primary me-2">REST API</span>
+                            <span class="text-muted">Октябрь 2024 — по настоящее время</span>
+                        </div>
+                        <p class="project-description mb-4">
+                            Разработка REST API для системы управления парковками с полным циклом CRUD
+                            и сложной бизнес-логикой работы парковочных мест.
+                        </p>
+
+                        <h5 class="text-witcher mb-3">Ключевые особенности:</h5>
+                        <ul class="project-features mb-4">
+                            <li>Полнофункциональное бэкенд-приложение с чистой архитектурой</li>
+                            <li>REST API с документацией OpenAPI (Swagger)</li>
+                            <li>Сложная бизнес-логика: проверка доступности мест, валидация клиентов</li>
+                            <li>Надежная модель данных с ORM SQLAlchemy и миграциями</li>
+                            <li>CI/CD пайплайн с тестами, линтингом и проверкой типов</li>
+                        </ul>
+
+                        <h5 class="text-witcher mb-3">Технологический стек:</h5>
+                        <div class="tech-stack mb-4">
+                            {% for tech in parking_tech_stack %}
+                            <span class="skill-badge">{{ tech }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/Luvtop1/api_parking" target="_blank"
+                               class="btn btn-primary me-3">
+                                <i class="fab fa-github me-2"></i>Исходный код
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Проект 2: Telegram бот для поиска фильмов -->
+            <div class="project-card mb-5">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <h3 class="project-title text-witcher mb-3">Telegram бот для поиска фильмов</h3>
+                        <div class="project-meta mb-3">
+                            <span class="badge bg-primary me-2">Telegram Bot</span>
+                            <span class="badge bg-primary me-2">API Integration</span>
+                            <span class="text-muted">2024 — по настоящее время</span>
+                        </div>
+                        <p class="project-description mb-4">
+                            Многофункциональный Telegram-бот с модульной архитектурой для поиска фильмов
+                            по различным критериям с интеграцией Kinopoisk API.
+                        </p>
+
+                        <h5 class="text-witcher mb-3">Ключевые особенности:</h5>
+                        <ul class="project-features mb-4">
+                            <li>Сложная логика взаимодействия на основе конечных автоматов (FSM)</li>
+                            <li>Модульная масштабируемая архитектура (MVC/MTA)</li>
+                            <li>Интеграция с Kinopoisk API с гибкой системой парсинга</li>
+                            <li>Система ведения истории запросов пользователей</li>
+                            <li>Безопасное хранение конфиденциальных данных</li>
+                        </ul>
+
+                        <h5 class="text-witcher mb-3">Технологический стек:</h5>
+                        <div class="tech-stack mb-4">
+                            {% for tech in bot_tech_stack %}
+                            <span class="skill-badge">{{ tech }}</span>
+                            {% endfor %}
+                        </div>
+
+                        <div class="project-actions">
+                            <a href="https://github.com/Luvtop1/telegram_bot_for_kinopoisk" target="_blank"
+                               class="btn btn-primary me-3">
+                                <i class="fab fa-github me-2"></i>Исходный код
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.project-card {
+    background: rgba(42, 42, 42, 0.8);
+    padding: 2.5rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: all 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.project-card:hover {
+    border-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.project-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+.project-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.project-features {
+    color: #d0d0d0;
+    padding-left: 1.5rem;
+}
+
+.project-features li {
+    margin-bottom: 0.5rem;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+    .project-card {
+        padding: 1.5rem;
+    }
+
+    .project-title {
+        font-size: 1.5rem;
+    }
+
+    .project-meta {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+{% endblock %}

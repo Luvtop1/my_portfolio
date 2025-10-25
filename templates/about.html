@@ -10,94 +10,127 @@
 
             <div class="about-content">
                 <p class="lead">
-                    Python разработчик с фокусом на создание качественного backend-кода.
-                    Специализируюсь на современных фреймворках и эффективных решениях.
+                    Мой путь в IT начался с любопытства к неизведанному, которое быстро переросло в осознанный
+                    фокус на Python-разработке. После прохождения курса Python Advanced я закрепил сложные концепции
+                    на реальном проекте — разработал Telegram-бота для поиска фильмов. В процессе я освоил
+                    взаимодействие с внешними API (Kinopoisk), парсинг JSON и научился выстраивать код по канонам
+                    чистой архитектуры. Не останавливаюсь на достигнутом: чтобы видеть полную картину, изучаю основы
+                    веб-разработки (HTML, CSS), слежу за отраслевыми трендами и постоянно оттачиваю навыки на практике.
+                    Мой принцип — писать не просто работающий, а чистый и масштабируемый код. Мои сильные стороны —
+                    это настойчивость, умение самостоятельно грызть гранит информации и ответственность за результат.
+                    Я горю желанием развиваться и создавать качественные решения.
                 </p>
 
-                <!-- Секция навыков -->
-                <h3 class="mt-5 mb-4 text-witcher">Технические навыки</h3>
-                <div class="row">
-                    <!-- Backend & Frameworks -->
-                    <div class="col-md-6 mb-4">
-                        <div class="skill-category">
-                            <h5 class="text-primary mb-3">
-                                <i class="fas fa-server me-2"></i>Backend & Фреймворки
-                            </h5>
-                            <div class="skills-grid">
-                                {% for skill in skills if 'FastAPI' in skill or 'Flask' in skill or 'REST Api' in skill %}
-                                <span class="skill-badge">{{ skill }}</span>
-                                {% endfor %}
-                            </div>
-                        </div>
-                    </div>
+                <!-- Практическое применение навыков -->
+                <h3 class="mt-5 mb-4 text-witcher">Практическое применение навыков</h3>
 
-                    <!-- Databases -->
-                    <div class="col-md-6 mb-4">
-                        <div class="skill-category">
-                            <h5 class="text-primary mb-3">
-                                <i class="fas fa-database me-2"></i>Базы данных
-                            </h5>
-                            <div class="skills-grid">
-                                {% for skill in skills if 'PostgreSQL' in skill or 'MySQL' in skill or 'SQLAlchemy' in skill or 'SQL' in skill %}
-                                <span class="skill-badge">{{ skill }}</span>
-                                {% endfor %}
-                            </div>
+                <!-- Backend & Frameworks -->
+                <div class="skill-application-card mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <i class="fas fa-server fa-3x text-witcher mb-3"></i>
+                            <h5>Backend & Фреймворки</h5>
                         </div>
-                    </div>
-
-                    <!-- Testing & Development -->
-                    <div class="col-md-6 mb-4">
-                        <div class="skill-category">
-                            <h5 class="text-primary mb-3">
-                                <i class="fas fa-vial me-2"></i>Тестирование & Разработка
-                            </h5>
-                            <div class="skills-grid">
-                                {% for skill in skills if 'Pytest' in skill or 'unittest' in skill or 'ООП' in skill or 'Асинхронное' in skill %}
-                                <span class="skill-badge">{{ skill }}</span>
-                                {% endfor %}
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- DevOps & Tools -->
-                    <div class="col-md-6 mb-4">
-                        <div class="skill-category">
-                            <h5 class="text-primary mb-3">
-                                <i class="fas fa-tools me-2"></i>DevOps & Инструменты
-                            </h5>
-                            <div class="skills-grid">
-                                {% for skill in skills if 'Docker' in skill or 'Git' in skill or 'Linux' in skill %}
-                                <span class="skill-badge">{{ skill }}</span>
-                                {% endfor %}
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Core & Fundamentals -->
-                    <div class="col-md-6 mb-4">
-                        <div class="skill-category">
-                            <h5 class="text-primary mb-3">
-                                <i class="fas fa-code me-2"></i>Основы & Фундаментальные знания
-                            </h5>
-                            <div class="skills-grid">
-                                {% for skill in skills if 'Python' in skill or 'Алгоритмы' in skill or 'HTML/CSS' in skill %}
-                                <span class="skill-badge">{{ skill }}</span>
-                                {% endfor %}
+                        <div class="col-md-10">
+                            <div class="application-examples">
+                                <div class="example-item">
+                                    <h6 class="text-primary">Flask в проекте "Система управления парковками"</h6>
+                                    <p class="mb-2">Разработал REST API с использованием Flask, реализовал полный цикл
+                                        CRUD операций для сущностей "Клиент", "Парковка", "Сессии". Использовал
+                                        Flask-SQLAlchemy для работы с базой данных и Flask-Migrate для управления
+                                        миграциями.</p>
+                                </div>
+                                <div class="example-item">
+                                    <h6 class="text-primary">Чистая архитектура и модульность</h6>
+                                    <p class="mb-0">Применил Factory Pattern для создания приложения и Blueprints для
+                                        организации маршрутов, что обеспечило масштабируемость и поддерживаемость
+                                        кода.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Опыт работы -->
-                <h3 class="mt-5 mb-4 text-witcher">Опыт работы</h3>
-                <div class="timeline">
-                    {% for exp in experience %}
-                    <div class="timeline-item mb-4">
-                        <h5 class="experience-position">{{ exp.position }}</h5>
-                        <p class="experience-period">{{ exp.company }} | {{ exp.year }}</p>
-                        <p class="experience-description">{{ exp.description }}</p>
+                <!-- Базы данных -->
+                <div class="skill-application-card mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <i class="fas fa-database fa-3x text-witcher mb-3"></i>
+                            <h5>Базы данных</h5>
+                        </div>
+                        <div class="col-md-10">
+                            <div class="application-examples">
+                                <div class="example-item">
+                                    <h6 class="text-primary">SQLAlchemy ORM в парковочной системе</h6>
+                                    <p class="mb-2">Спроектировал и реализовал модель данных с использованием SQLAlchemy
+                                        ORM. Добавил индексы для часто запрашиваемых полей (номера машин, статус
+                                        парковки) и уникальные ограничения для предотвращения логических ошибок.</p>
+                                </div>
+                                <div class="example-item">
+                                    <h6 class="text-primary">Peewee ORM в Telegram боте</h6>
+                                    <p class="mb-0">Реализовал систему ведения истории запросов пользователей с
+                                        использованием Peewee ORM и SQLite, что позволило сохранять контекст поиска для
+                                        анализа и улучшения сервиса.</p>
+                                </div>
+                            </div>
+                        </div>
                     </div>
-                    {% endfor %}
+                </div>
+
+                <!-- Тестирование -->
+                <div class="skill-application-card mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <i class="fas fa-vial fa-3x text-witcher mb-3"></i>
+                            <h5>Тестирование</h5>
+                        </div>
+                        <div class="col-md-10">
+                            <div class="application-examples">
+                                <div class="example-item">
+                                    <h6 class="text-primary">Pytest и Factory Boy</h6>
+                                    <p class="mb-2">Настроил полноценное тестирование с использованием Pytest и Factory
+                                        Boy. Покрыл код модульными и интеграционными тестами, создал фикстуры для
+                                        изоляции тестов и генерации тестовых данных.</p>
+                                </div>
+                                <div class="example-item">
+                                    <h6 class="text-primary">CI/CD с GitHub Actions</h6>
+                                    <p class="mb-0">Реализовал CI/CD пайплайн, который автоматически запускает тесты,
+                                        линтинг (Flake8) и проверку типов (Mypy) для каждого пуша и пул-реквеста.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DevOps & Инструменты -->
+                <div class="skill-application-card mb-4">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <i class="fas fa-tools fa-3x text-witcher mb-3"></i>
+                            <h5>DevOps & Инструменты</h5>
+                        </div>
+                        <div class="col-md-10">
+                            <div class="application-examples">
+                                <div class="example-item">
+                                    <h6 class="text-primary">Docker и контейнеризация</h6>
+                                    <p class="mb-2">Использую Docker для создания изолированных сред разработки и
+                                        развертывания приложений. Понимаю принципы контейнеризации и оркестрации.</p>
+                                </div>
+                                <div class="example-item">
+                                    <h6 class="text-primary">Git и система контроля версий</h6>
+                                    <p class="mb-0">Применяю Git для контроля версий, создаю feature branches, работаю
+                                        с pull requests и code review. Использую GitFlow-like workflow в проектах.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Кнопка для перехода к проектам -->
+                <div class="text-center mt-5">
+                    <a href="{{ url_for('projects') }}" class="btn btn-primary btn-lg">
+                        <i class="fas fa-code me-2"></i>Подробнее о проектах
+                    </a>
                 </div>
             </div>
         </div>
@@ -105,57 +138,75 @@
 </div>
 
 <style>
-/* Стили для опыта работы */
-.experience-position {
-    color: #ffffff !important; /* Белый цвет вместо синего */
+.skill-application-card {
+    background: rgba(42, 42, 42, 0.8);
+    padding: 2rem;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: all 0.3s ease;
+}
+
+.skill-application-card:hover {
+    border-color: var(--secondary-color);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.application-examples {
+    border-left: 3px solid var(--secondary-color);
+    padding-left: 1.5rem;
+}
+
+.example-item {
+    margin-bottom: 1.5rem;
+}
+
+.example-item:last-child {
+    margin-bottom: 0;
+}
+
+.example-item h6 {
+    color: var(--secondary-color) !important;
     font-weight: 600;
     margin-bottom: 0.5rem;
 }
 
-.experience-period {
-    color: #b0b0b0 !important; /* Светло-серый для лучшей видимости */
-    font-size: 1rem;
-    font-weight: 500;
-    margin-bottom: 0.75rem;
-    opacity: 0.9;
-}
-
-.experience-description {
-    color: #d0d0d0 !important; /* Светло-серый для описания */
+.example-item p {
+    color: #d0d0d0;
     line-height: 1.6;
     margin-bottom: 0;
 }
 
-/* Убедимся, что timeline сохраняет свои стили */
-.timeline-item {
-    border-left: 2px solid var(--secondary-color);
-    padding-left: 20px;
-    margin-left: 10px;
-    position: relative;
-}
-
-.timeline-item::before {
-    content: '';
-    position: absolute;
-    left: -6px;
-    top: 0;
-    width: 10px;
-    height: 10px;
-    background: var(--secondary-color);
-    border-radius: 50%;
-}
-
 /* Адаптивность */
 @media (max-width: 768px) {
-    .experience-position {
+    .skill-application-card {
+        padding: 1.5rem;
+    }
+
+    .application-examples {
+        padding-left: 1rem;
+        border-left-width: 2px;
+    }
+
+    .skill-application-card .col-md-2 {
+        margin-bottom: 1rem;
+    }
+
+    .skill-application-card .col-md-2 h5 {
         font-size: 1.1rem;
     }
+}
 
-    .experience-period {
-        font-size: 0.95rem;
+@media (max-width: 576px) {
+    .skill-application-card {
+        padding: 1rem;
     }
 
-    .experience-description {
+    .example-item h6 {
+        font-size: 1rem;
+    }
+
+    .example-item p {
         font-size: 0.9rem;
     }
 }

@@ -1,6 +1,6 @@
 :root {
     --primary-color: #f5f5f5;  /* Белый вместо синего */
-    --secondary-color: #cd412b; /* Красный/кирпичный как в Ведьмаке */
+    --secondary-color: #cd412b; /* Красный/кирпичный*/
     --dark-color: #0a0a0a;     /* Почти черный */
     --light-color: #1a1a1a;    /* Темно-серый */
     --accent-color: #8b0000;   /* Темно-красный */
@@ -58,7 +58,7 @@ body {
     overflow: hidden;
 }
 
-/* Эффект как в Ведьмаке - добавьте текстуру */
+/* Эффект*/
 .hero-section::before {
     content: '';
     position: absolute;
@@ -120,7 +120,7 @@ body {
 
 /* Кнопки */
 .btn {
-    border-radius: 2px; /* Более угловато как в Ведьмаке */
+    border-radius: 2px; /* Более угловато*/
     padding: 12px 30px;
     font-weight: 600;
     transition: all 0.3s ease;
@@ -521,7 +521,7 @@ button:focus-visible {
     padding: 12px 20px;
 }
 
-/* Убедимся, что все кнопки одинаковой высоты */
+/* Все кнопки одинаковой высоты */
 .btn-outline-primary {
     border: 2px solid var(--secondary-color) !important;
     min-height: 50px;

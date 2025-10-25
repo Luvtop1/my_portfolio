@@ -29,7 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }, observerOptions);
 
-    // Наблюдаем за элементами для анимации
+    // Наблюдение за элементами для анимации
     document.querySelectorAll('.skill-card, .timeline-item').forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(30px)';

@@ -14,35 +14,26 @@ def index():
 # Страница "Обо мне"
 @app.route('/about')
 def about():
-    skills = [
-        'Фреймворки: FastAPI, Flask',
-        'PostgreSQL, MySQL, SQLAlchemy',
-        'Опыт работы с REST Api',
-        'Pytest, unittest',
-        'Асинхронное программирование',
-        'Знание ООП',
-        'Git / GitLab',
-        'Опыт работы с Docker. Понимание принципов контейнеризации',
-        'Python',
-        'Linux (bash, командная строка, базовое администрирование)',
-        'Алгоритмы и структуры данных',
-        'HTML/CSS',
-        'SQL'
+    return render_template('about.html')
+
+
+# Страница проектов
+@app.route('/projects')
+def projects():
+    parking_tech_stack = [
+        'Python', 'Flask', 'Flask-SQLAlchemy', 'Flask-Migrate', 'REST API',
+        'Marshmallow', 'Pytest', 'Factory Boy', 'Faker', 'Flake8', 'Mypy',
+        'GitHub Actions', 'SQLite', 'OpenAPI', 'Alembic'
     ]
 
-    experience = [
-        {
-            'year': '2024 — по настоящее время',
-            'position': 'Проектная деятельность по Backend-разработке (Python)',
-            'description': 'Разработка REST API для системы управления парковками.'
-        },
-        {
-            'year': '2024 — по настоящее время',
-            'description': 'Разработка Telegram-бота для поиска фильмов.'
-        }
+    bot_tech_stack = [
+        'Python', 'Telebot', 'Kinopoisk API', 'Peewee', 'SQLite',
+        'python-dotenv', 'Requests', 'JSON', 'State Machine', 'MVC/MTA'
     ]
 
-    return render_template('about.html', skills=skills, experience=experience)
+    return render_template('projects.html',
+                           parking_tech_stack=parking_tech_stack,
+                           bot_tech_stack=bot_tech_stack)
 
 
 # Страница контактов
